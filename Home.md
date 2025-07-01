@@ -5,8 +5,6 @@ There's a few things going on with this code.
 1. A personal site with links to some work I've done.
 2. A testbed to try out various web animations techniques.
 
-As I play around with the animation code, I've been capturing various resources, captured below.
-
 # Resources and inspiration
 
 ## The Loop
