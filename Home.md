@@ -11,16 +11,17 @@ As I play around with the animation code, I've been capturing various resources,
 
 ## The Loop
 
-https://www.youtube.com/watch?v=cCOL7MC4Pl0
+[Jake Archibald on the web browser event loop, setTimeout, micro tasks, requestAnimationFrame...](https://www.youtube.com/watch?v=cCOL7MC4Pl0)
 
 ## Canvas
 
-https://scaledinnovation.com/analytics/splines/aboutSplines.html
+[About Splines](https://scaledinnovation.com/analytics/splines/aboutSplines.html)
 
-https://developer.mozilla.org/en-US/docs/Games/Anatomy
+[MDN Web Docs: Anatomy of a video game](https://developer.mozilla.org/en-US/docs/Games/Anatomy)
 
 ## SVG
 
-https://medium.com/@bragg/cubic-bezier-curves-with-svg-paths-a326bb09616f
+[Joshua Bragg: Cubic Bezier Curves with SVG Paths](https://medium.com/@bragg/cubic-bezier-curves-with-svg-paths-a326bb09616f)
 
-https://www.nan.fyi/svg-paths/bezier-curves
+[NaN: Bezier Curves]( https://www.nan.fyi/svg-paths/bezier-curves)
+
