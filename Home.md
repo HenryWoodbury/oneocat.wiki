@@ -16,9 +16,11 @@ https://www.youtube.com/watch?v=cCOL7MC4Pl0
 ## Canvas
 
 https://scaledinnovation.com/analytics/splines/aboutSplines.html
+
 https://developer.mozilla.org/en-US/docs/Games/Anatomy
 
 ## SVG
 
 https://medium.com/@bragg/cubic-bezier-curves-with-svg-paths-a326bb09616f
+
 https://www.nan.fyi/svg-paths/bezier-curves
